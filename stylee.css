@@ -1,0 +1,15 @@
+h1,h2,p{
+    color: rgb(247, 6, 127);
+    background-color: black;
+}
+p{
+    color: rgb(227, 231, 227);
+    font-size: 20px;
+}
+img{
+    width: 950px;
+}
+body{
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.61);
+}
